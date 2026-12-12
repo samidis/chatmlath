@@ -37,7 +37,7 @@
 \
 `, 'https://rawcdn.githack.com/waleed-qaid/des/be9e1d25a3f5960e1ab57e2dca7fd843952cdfbe/www.1des.net-chatt-www.s6acl.com-color1.js', 'getScript', '.loginstat', 'insertAfter', "<div class='fr borderg minix' style='padding:2px;background-color:white;margin-top: 4px;margin-right: 5px;'>  استايلات و حقـوق :<a href=''>شات مـلاذ</a></div>", "</div>", '1px 0', '2px solid #434343', '1px solid #4F565E', '1px solid #434343', '2px', '3px', 'css', '.hand.nosel.fl.uzr.border', '<input id="stealth" type="checkbox" value="" maxlength="12"><i class="fa fa-eye-slash" aria-hidden="true">', 'html', '.checkbox label', 'body', `<link rel="stylesheet" type="text/css" href="">
 \
-<link href="https://raw.githack.com/noorromas/chatmlath3/main/chatmlath2.css" rel="stylesheet" type="text/css" />
+<link href="https://raw.githack.com/samidis/chatmlath/refs/heads/main/chatmlath2.css" rel="stylesheet" type="text/css" />
 
 \
 <style>
